@@ -13,7 +13,9 @@ export default defineConfig({
         html
           .replace(/%BRAND_TITLE%/g, esc(brand.title))
           .replace(/%BRAND_TAGLINE%/g, esc(brand.tagline))
-          .replace(/%BRAND_THEME%/g, esc(brand.themeColor)),
+          .replace(/%BRAND_THEME%/g, esc(brand.themeColor))
+          .replace(/%BRAND_URL%/g, esc(brand.siteUrl))
+          .replace(/%BRAND_OG_IMAGE%/g, esc(brand.siteUrl + brand.ogImage)),
     },
   ],
   server: { host: '0.0.0.0', port: 5173 },
